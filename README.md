@@ -1,4 +1,4 @@
-# Smart Unit Converter 🔄
+# Smart Unit Converter 
 
 A clean, fast unit converter that actually works the way you'd expect. No ads, no bloat, just quick conversions with a modern interface.
 
