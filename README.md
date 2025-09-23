@@ -1,53 +1,26 @@
 # Unit Converter
 
-A simple, responsive **Unit Converter** built with HTML, CSS (Tailwind + custom styles), and JavaScript.  
-Convert between **temperature, length, and mass** with a clean UI.
-
----
+A clean, intuitive app to convert units of Temperature, Length, and Mass instantly. No frameworks, just vanilla JavaScript and Tailwind CSS.
 
 ## Features
-- Convert between units (°C ↔ °F, meters ↔ feet, kg ↔ lb).
-- Instant results as you type.
-- Mobile-friendly, responsive design.
-- Clear “reset” function.
-- Small note showing conversion context.
 
----
+- Multiple categories: Temperature (°C ↔ °F), Length (meters ↔ feet), Mass (kg ↔ pounds)  
+- Real-time conversion as you type  
+- Responsive design for desktop, tablet, and mobile  
+- Reset button to quickly clear inputs and selections  
+- Error handling for invalid inputs  
+- Base-unit system for consistent conversions  
+- Modular, easy-to-expand JavaScript code  
 
-## Tech Stack
-- **HTML5** – structure  
-- **Tailwind CSS + custom CSS** – styling  
-- **Vanilla JavaScript** – logic  
+## Demo
 
----
+[Live Demo](https://kimiya00.github.io/Unit-Converter/)
 
 ## Getting Started
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/Kimiya00/unit-converter.git
+Clone the repo and open `index.html` in your browser:
 
-
-## Why I Built This
-I wanted a small project to:
-
-- Practice **DOM manipulation** and **modular JavaScript**.  
-- Combine **utility-first styling (Tailwind)** with **custom CSS**.  
-- Build something **practical and easy to expand**.  
-
----
-
-## Challenges & Solutions
-
-**Challenge:** Handling conversions with different formulas (e.g., °C ↔ °F isn’t linear like meters ↔ feet).  
-**Solution:** Designed a **base-unit system** (convert everything to Celsius/meters/kg first, then to target).
-
-**Challenge:** Keeping UI readable across devices.  
-**Solution:** Combined **Tailwind responsive utilities** with **custom media queries**.  
-
----
-
-## Future Improvements
-- Add more categories (speed, volume, time).  
-- Support **dark mode**.  
-- Save last-used category/units in **localStorage**.  
+```bash
+git clone https://github.com/yourusername/unit-converter.git
+cd unit-converter
+python -m http.server 8000
