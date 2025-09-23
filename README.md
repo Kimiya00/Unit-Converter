@@ -28,28 +28,26 @@ Convert between **temperature, length, and mass** with a clean UI.
    git clone https://github.com/Kimiya00/unit-converter.git
 
 
-Why I Built This
-
+## Why I Built This
 I wanted a small project to:
 
-Practice DOM manipulation and modular JavaScript.
+- Practice **DOM manipulation** and **modular JavaScript**.  
+- Combine **utility-first styling (Tailwind)** with **custom CSS**.  
+- Build something **practical and easy to expand**.  
 
-Combine utility-first styling (Tailwind) with custom CSS.
+---
 
-Build something practical and easy to expand.
+## Challenges & Solutions
 
-Challenges & Solutions
+**Challenge:** Handling conversions with different formulas (e.g., °C ↔ °F isn’t linear like meters ↔ feet).  
+**Solution:** Designed a **base-unit system** (convert everything to Celsius/meters/kg first, then to target).
 
-Challenge: Handling conversions with different formulas (e.g., °C ↔ °F isn’t linear like meters ↔ feet).
-Solution: Designed a base-unit system (e.g., convert everything to Celsius/meters/kg first, then to target).
+**Challenge:** Keeping UI readable across devices.  
+**Solution:** Combined **Tailwind responsive utilities** with **custom media queries**.  
 
-Challenge: Keeping UI readable across devices.
-Solution: Combined Tailwind responsive utilities with custom media queries.
+---
 
-Future Improvements
-
-Add more categories (speed, volume, time).
-
-Support dark mode.
-
-Save last-used category/units in localStorage.
+## Future Improvements
+- Add more categories (speed, volume, time).  
+- Support **dark mode**.  
+- Save last-used category/units in **localStorage**.  
