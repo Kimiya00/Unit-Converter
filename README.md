@@ -26,6 +26,8 @@ open index.html
 
 That's it. No build process, no dependencies.
 
+**[Try it live →](https://kimiya00.github.io/unit-converter)**
+
 ## Key Features
 
 - 6 conversion categories (temperature, length, mass, volume, area, speed)
@@ -34,6 +36,19 @@ That's it. No build process, no dependencies.
 - Conversion history tracking
 - Custom decimal precision
 - Fully responsive design
+
+## How to Use
+
+**Basic conversion:**
+- Select category (temperature, length, etc.)
+- Enter your value
+- Choose from/to units
+- See instant results
+
+**Advanced features:**
+- Click ⇄ to swap units
+- Adjust decimal precision (0-10 places)
+- View recent conversions in history
 
 ## Challenges I Solved
 
